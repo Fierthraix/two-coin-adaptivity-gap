@@ -1,0 +1,14 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Checking Tape
+Checking TapeBox
+Checking TapeDelete
+Checking Chart
+Checking Rotation
+Checking PacketSigns
+Checking Realize
+Checking Score
+Checking Transverse
+Checking Dyadic
+Checking Comparison
+84 declarations audited. Axioms: ['Classical.choice', 'Quot.sound', 'propext']
+Checked files under an isolated local build directory (path omitted).

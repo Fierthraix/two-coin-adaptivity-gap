@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite the AI-assisted research and the source question; no priority claim is made."
+title: "Two-coin testing with identical marginals"
+authors:
+  - name: "Fierthraix"
+    website: "https://github.com/Fierthraix"
+version: "0.1.0"
+license: Apache-2.0
+repository-code: "https://github.com/Fierthraix/two-coin-adaptivity-gap"
+keywords:
+  - Lean 4
+  - partial formalization
+  - AI-assisted research
