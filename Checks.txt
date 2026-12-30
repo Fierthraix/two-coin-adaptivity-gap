@@ -10,5 +10,92 @@ Checking Score
 Checking Transverse
 Checking Dyadic
 Checking Comparison
-84 declarations audited. Axioms: ['Classical.choice', 'Quot.sound', 'propext']
+Checking Steering
+Checking Decode
+Checking Assembly
+Checking GridDecode
+Checking AtomSum
+Checking BinomialAtom
+Checking KernelCost
+Checking TiltSum
+Checking PacketAnalytic
+Checking FourierPacket
+Checking Decay
+Checking Gap
+Checking Localization
+Checking Oscillatory
+Checking Reconstruction
+Checking IntegerCounts
+Checking GlobalMass
+Checking LocalMass
+Checking Critical
+Checking AngularCount
+Checking Longitudinal
+Checking PhaseBounds
+Checking GraphPhase
+Checking Explicit
+Checking PlaneMix
+Checking PlaneStep
+Checking PlaneParts
+Checking Plane
+Checking CriticalGeometry
+Checking RootSelect
+Checking Joint
+Checking Profiles
+43 proof modules, 689 named theorems/lemmas (79 private).
+1813 kernel theorem entries including generated helpers. Dependencies: ['Classical.choice', 'Quot.sound', 'propext']
+Verified Decay.lower
+Verified Gap.c_pos
+Verified Gap.allBudgets
+Verified Gap.lower
+Verified Gap.bounds
+Verified Gap.beyond
+Verified Profiles.envelope
+Verified Joint.select
+Verified Plane.uniform
+Verified Critical.upper
+Replayed Tape (74 entries)
+Replayed TapeBox (45 entries)
+Replayed TapeDelete (26 entries)
+Replayed Chart (14 entries)
+Replayed Rotation (24 entries)
+Replayed PacketSigns (16 entries)
+Replayed Realize (71 entries)
+Replayed Score (114 entries)
+Replayed Transverse (9 entries)
+Replayed Dyadic (12 entries)
+Replayed Comparison (31 entries)
+Replayed Steering (71 entries)
+Replayed Decode (48 entries)
+Replayed Assembly (16 entries)
+Replayed GridDecode (97 entries)
+Replayed AtomSum (28 entries)
+Replayed BinomialAtom (18 entries)
+Replayed KernelCost (27 entries)
+Replayed TiltSum (11 entries)
+Replayed PacketAnalytic (117 entries)
+Replayed FourierPacket (102 entries)
+Replayed Decay (31 entries)
+Replayed Gap (52 entries)
+Replayed Localization (198 entries)
+Replayed Oscillatory (231 entries)
+Replayed Reconstruction (83 entries)
+Replayed IntegerCounts (86 entries)
+Replayed GlobalMass (18 entries)
+Replayed LocalMass (65 entries)
+Replayed Critical (84 entries)
+Replayed AngularCount (49 entries)
+Replayed Longitudinal (104 entries)
+Replayed PhaseBounds (80 entries)
+Replayed GraphPhase (44 entries)
+Replayed Explicit (1 entries)
+Replayed PlaneMix (18 entries)
+Replayed PlaneStep (15 entries)
+Replayed PlaneParts (26 entries)
+Replayed Plane (49 entries)
+Replayed CriticalGeometry (194 entries)
+Replayed RootSelect (28 entries)
+Replayed Joint (9 entries)
+Replayed Profiles (34 entries)
+Lean kernel replay passed for 43 local modules.
 Checked files under an isolated local build directory (path omitted).
