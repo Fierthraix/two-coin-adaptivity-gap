@@ -1,5 +1,13 @@
 # Two-coin testing with identical marginals
 
+**The sharp order is now fully checked in Lean:** for the finite-support model in [MathOverflow 515367](https://mathoverflow.net/questions/515367/how-large-is-the-adaptivity-gap-for-two-coin-mixtures-with-identical-marginals), the worst-case adaptivity gap is Theta(n^(6/7)) for n >= 2. The earlier conditional upper-bound hypotheses have been discharged.
+
+See [the complete sharp proof](CoinSharpVerified/README.md), [exact transcript theorem](CoinSharpVerified/TranscriptModel.lean) (TranscriptModel.Input.sharp), and [verification record](CoinSharpVerified/Verification.md). The recorded clean build and separate Lean kernel replay cover 141 proof modules and 2,108 named theorem/lemma audits. Only standard Lean axioms occur; the leading constant remains undetermined. The randomized-policy reduction is analytical, as noted in the verification report. No scientific priority or external peer-review claim.
+
+The following earlier snapshot is retained for provenance and is superseded by the sharp proof above. Its conditional-upper-bound limitation applies only to the historical snapshot at the repository root.
+
+## Earlier lower-bound snapshot (historical)
+
 **Lean proves that the worst-case adaptive advantage is unbounded.** For [Shannon Morris’s MathOverflow question 515367](https://mathoverflow.net/questions/515367/how-large-is-the-adaptivity-gap-for-two-coin-mixtures-with-identical-marginals), the recorded theorem is
 $$
 \exists c>0\quad\forall n\ge2,\qquad c\,n^{6/7}\le C_n\le n-1.

@@ -1,0 +1,311 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Checking Tape
+Checking TapeBox
+Checking TapeDelete
+Checking Chart
+Checking Rotation
+Checking PacketSigns
+Checking Realize
+Checking Score
+Checking Transverse
+Checking Dyadic
+Checking Comparison
+Checking Steering
+Checking Decode
+Checking Assembly
+Checking GridDecode
+Checking AtomSum
+Checking BinomialAtom
+Checking KernelCost
+Checking TiltSum
+Checking PacketAnalytic
+Checking FourierPacket
+Checking Decay
+Checking Gap
+Checking Localization
+Checking Oscillatory
+Checking Reconstruction
+Checking IntegerCounts
+Checking GlobalMass
+Checking LocalMass
+Checking Critical
+Checking AngularCount
+Checking Longitudinal
+Checking PhaseBounds
+Checking GraphPhase
+Checking Explicit
+Checking PlaneMix
+Checking PlaneStep
+Checking PlaneParts
+Checking Plane
+Checking CriticalGeometry
+Checking RootSelect
+Checking Joint
+Checking Profiles
+Checking Primitive
+Checking Parameters
+Checking NormalFrame
+Checking SymbolFamily
+Checking FixedKernel
+Checking SmoothFrame
+Checking SmoothPartition
+Checking SectorGate
+Checking ProfilesFixed
+Checking UniformJet
+Checking UniformBox
+Checking Concrete
+Checking Annuli
+Checking SourceMass
+Checking RateBand
+Checking Centered
+Checking Charges
+Checking Batch
+Checking CubeKey
+Checking RadialIntegral
+Checking BandRestore
+Checking MatchedRoot
+Checking SwapRestore
+Checking Regroup
+Checking AlignedCube
+Checking CriticalArcs
+Checking TapeExchange
+Checking LongFirst
+Checking LongFirstArcs
+Checking LongFirstBudget
+Checking ShearMass
+Checking EndMass
+Checking TapeSymmetry
+Checking SplitScale
+Checking RateCoords
+Checking Canonical
+Checking Sectors
+Checking WindowCost
+Checking SectorCost
+Checking CubeTest
+Checking Noncritical
+Checking ShortArc
+Checking ParityPatch
+Checking NoncriticalTorus
+Checking ShortCost
+Checking SectorCover
+Checking SectorBridge
+Checking RegularCost
+Checking Cutoffs
+Checking EndGeometry
+Checking EndKernel
+Checking SectorComplete
+Checking ErrorSum
+Checking Interior
+Checking EndCost
+Checking InteriorFinal
+Checking RareDirection
+Checking RareRoot
+Checking RareCoords
+Checking RareBend
+Checking RareGain
+Checking RareProfile
+Checking RareGraph
+Checking RareSlope
+Checking RareStrip
+Checking RareStripCost
+Checking RareFar
+Checking RareRootJac
+Checking RareRootNear
+Checking RareRootMatch
+Checking RareRootPatch
+Checking RareSector
+Checking RareTransform
+Checking RareSectorLift
+Checking RareLift
+Checking RareSectorCost
+Checking RareGrid
+Checking RareCutoffs
+Checking RarePlaneMix
+Checking RarePlaneStep
+Checking RarePlane
+Checking RareEndMass
+Checking RareEndGeometry
+Checking RareEndCost
+Checking RareAggregate
+Checking SmallSplit
+Checking InteriorCover
+Checking PrefixDefect
+Checking LowRate
+Checking Uncovered
+Checking RareAssembly
+Checking RareCertificate
+Checking SharpGap
+Checking Universal
+Checking Mixture
+Checking BorelWitness
+Checking BorelEquality
+Checking TranscriptModel
+141 proof modules, 2108 named theorems/lemmas (209 private).
+4520 kernel theorem entries including generated helpers. Dependencies: ['Classical.choice', 'Quot.sound', 'propext']
+Verified Decay.lower
+Verified Gap.c_pos
+Verified Gap.allBudgets
+Verified Gap.lower
+Verified Gap.bounds
+Verified Gap.beyond
+Verified Profiles.envelope
+Verified Joint.select
+Verified Plane.uniform
+Verified Critical.upper
+Verified RareCertificate.available
+Verified RareCertificate.upper
+Verified Uncovered.remove
+Verified Gap.sharpUpper
+Verified Gap.sharp
+Verified Gap.sharpPolicies
+Verified Gap.sublinear
+Verified Universal.coherentUpper
+Verified Mixture.upper
+Verified Mixture.ratios_eq
+Verified Mixture.sharp
+Verified TranscriptModel.Input.sharp
+Verified TranscriptModel.Input.sharpPolicies
+Verified TranscriptModel.Input.C_eq
+Replayed Tape (74 entries)
+Replayed TapeBox (45 entries)
+Replayed TapeDelete (26 entries)
+Replayed Chart (14 entries)
+Replayed Rotation (24 entries)
+Replayed PacketSigns (16 entries)
+Replayed Realize (71 entries)
+Replayed Score (114 entries)
+Replayed Transverse (9 entries)
+Replayed Dyadic (12 entries)
+Replayed Comparison (31 entries)
+Replayed Steering (71 entries)
+Replayed Decode (48 entries)
+Replayed Assembly (16 entries)
+Replayed GridDecode (97 entries)
+Replayed AtomSum (28 entries)
+Replayed BinomialAtom (18 entries)
+Replayed KernelCost (27 entries)
+Replayed TiltSum (11 entries)
+Replayed PacketAnalytic (117 entries)
+Replayed FourierPacket (102 entries)
+Replayed Decay (31 entries)
+Replayed Gap (52 entries)
+Replayed Localization (198 entries)
+Replayed Oscillatory (231 entries)
+Replayed Reconstruction (83 entries)
+Replayed IntegerCounts (86 entries)
+Replayed GlobalMass (18 entries)
+Replayed LocalMass (65 entries)
+Replayed Critical (84 entries)
+Replayed AngularCount (49 entries)
+Replayed Longitudinal (104 entries)
+Replayed PhaseBounds (80 entries)
+Replayed GraphPhase (44 entries)
+Replayed Explicit (1 entries)
+Replayed PlaneMix (18 entries)
+Replayed PlaneStep (15 entries)
+Replayed PlaneParts (26 entries)
+Replayed Plane (49 entries)
+Replayed CriticalGeometry (194 entries)
+Replayed RootSelect (28 entries)
+Replayed Joint (9 entries)
+Replayed Profiles (34 entries)
+Replayed Primitive (19 entries)
+Replayed Parameters (22 entries)
+Replayed NormalFrame (11 entries)
+Replayed SymbolFamily (58 entries)
+Replayed FixedKernel (78 entries)
+Replayed SmoothFrame (10 entries)
+Replayed SmoothPartition (104 entries)
+Replayed SectorGate (53 entries)
+Replayed ProfilesFixed (21 entries)
+Replayed UniformJet (3 entries)
+Replayed UniformBox (42 entries)
+Replayed Concrete (19 entries)
+Replayed Annuli (42 entries)
+Replayed SourceMass (12 entries)
+Replayed RateBand (27 entries)
+Replayed Centered (64 entries)
+Replayed Charges (53 entries)
+Replayed Batch (49 entries)
+Replayed CubeKey (37 entries)
+Replayed RadialIntegral (82 entries)
+Replayed BandRestore (17 entries)
+Replayed MatchedRoot (117 entries)
+Replayed SwapRestore (58 entries)
+Replayed Regroup (38 entries)
+Replayed AlignedCube (64 entries)
+Replayed CriticalArcs (19 entries)
+Replayed TapeExchange (19 entries)
+Replayed LongFirst (64 entries)
+Replayed LongFirstArcs (56 entries)
+Replayed LongFirstBudget (6 entries)
+Replayed ShearMass (24 entries)
+Replayed EndMass (86 entries)
+Replayed TapeSymmetry (105 entries)
+Replayed SplitScale (36 entries)
+Replayed RateCoords (38 entries)
+Replayed Canonical (12 entries)
+Replayed Sectors (40 entries)
+Replayed WindowCost (22 entries)
+Replayed SectorCost (16 entries)
+Replayed CubeTest (28 entries)
+Replayed Noncritical (175 entries)
+Replayed ShortArc (31 entries)
+Replayed ParityPatch (30 entries)
+Replayed NoncriticalTorus (33 entries)
+Replayed ShortCost (9 entries)
+Replayed SectorCover (114 entries)
+Replayed SectorBridge (51 entries)
+Replayed RegularCost (11 entries)
+Replayed Cutoffs (35 entries)
+Replayed EndGeometry (50 entries)
+Replayed EndKernel (81 entries)
+Replayed SectorComplete (22 entries)
+Replayed ErrorSum (12 entries)
+Replayed Interior (16 entries)
+Replayed EndCost (14 entries)
+Replayed InteriorFinal (6 entries)
+Replayed RareDirection (31 entries)
+Replayed RareRoot (67 entries)
+Replayed RareCoords (21 entries)
+Replayed RareBend (41 entries)
+Replayed RareGain (7 entries)
+Replayed RareProfile (20 entries)
+Replayed RareGraph (7 entries)
+Replayed RareSlope (28 entries)
+Replayed RareStrip (14 entries)
+Replayed RareStripCost (33 entries)
+Replayed RareFar (10 entries)
+Replayed RareRootJac (49 entries)
+Replayed RareRootNear (13 entries)
+Replayed RareRootMatch (22 entries)
+Replayed RareRootPatch (23 entries)
+Replayed RareSector (31 entries)
+Replayed RareTransform (56 entries)
+Replayed RareSectorLift (15 entries)
+Replayed RareLift (8 entries)
+Replayed RareSectorCost (9 entries)
+Replayed RareGrid (54 entries)
+Replayed RareCutoffs (26 entries)
+Replayed RarePlaneMix (19 entries)
+Replayed RarePlaneStep (17 entries)
+Replayed RarePlane (48 entries)
+Replayed RareEndMass (53 entries)
+Replayed RareEndGeometry (28 entries)
+Replayed RareEndCost (10 entries)
+Replayed RareAggregate (42 entries)
+Replayed SmallSplit (11 entries)
+Replayed InteriorCover (17 entries)
+Replayed PrefixDefect (66 entries)
+Replayed LowRate (37 entries)
+Replayed Uncovered (10 entries)
+Replayed RareAssembly (13 entries)
+Replayed RareCertificate (5 entries)
+Replayed SharpGap (5 entries)
+Replayed Universal (38 entries)
+Replayed Mixture (14 entries)
+Replayed BorelWitness (14 entries)
+Replayed BorelEquality (14 entries)
+Replayed TranscriptModel (161 entries)
+Lean kernel replay passed for 141 local modules.
+Checked files under [local build directory redacted for publication]
